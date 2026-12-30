@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Propulsion sizing tool</title>
+<meta name="claude:search" content="A propulsion sizing tool for IRI customers. A person answers questions on thrust, burn time, size, mass and available fluids, and gets preliminary cold gas, liquid, hybrid and solid rocket solutions with a scaled drawing, performance curves and mass breakdown. Navy and orange engineering look.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Describe what your system needs and get a preliminary propulsion solution from IRI.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" id="home"><b>IRI</b><span>Italian Rocketry Industry</span></a>
+  <nav id="tabs" aria-label="Sections"><button type="button" id="tab-ask">Requirements</button><button type="button" id="tab-out">Solutions</button></nav>
+</header>
+
+<main id="ask">
+  <section class="intro">
+    <h1>Tell us what you need. We size the propulsion.</h1>
+    <p>Answer what you know and leave the rest empty. You do not have to choose an engine type.</p>
+    <div class="examples"><span id="ex-label">Start from an example</span><div id="examples" role="group" aria-labelledby="ex-label"></div></div>
+  </section>
+  <div class="wizard">
+    <ol id="steps"></ol>
+    <form id="form" novalidate></form>
+  </div>
+</main>
+
+<main id="out" hidden></main>
+
+<footer>
+  <p>Preliminary sizing for first discussions. It is not an offer, a design release or a safety assessment. Every value needs confirmation by IRI engineers and by test.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/performance-data.js"></script>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
